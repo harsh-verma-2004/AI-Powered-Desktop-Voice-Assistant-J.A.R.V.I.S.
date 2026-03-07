@@ -1,0 +1,8 @@
+eel
+SpeechRecognition
+pyttsx3
+pyaudio
+opencv-python
+face-recognition
+numpy
+playsound
